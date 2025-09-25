@@ -1,0 +1,280 @@
+/* Ogólne style */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f8fafc;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(90deg, #1e3a8a, #2563eb);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 50px 20px;
+    margin: 20px auto;
+    max-width: 1000px;
+    border-radius: 10px;
+}
+
+#hero {
+    background: linear-gradient(120deg, #2563eb, #9333ea);
+    color: white;
+    text-align: center;
+}
+
+#hero h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+#hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+#hero a {
+    display: inline-block;
+    padding: 12px 24px;
+    background: white;
+    color: #2563eb;
+    font-weight: bold;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+#hero a:hover {
+    background: #f1f5f9;
+}
+
+/* Usługi */
+#uslugi {
+    background: #e0f2fe;
+}
+
+#uslugi h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#uslugi .grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap; /* dzięki temu na małych ekranach kafelki spadają pod siebie */
+    justify-content: center;
+}
+
+#uslugi .card {
+    flex: 1;
+    min-width: 250px;  /* minimalna szerokość kafelka */
+    max-width: 300px;  /* maksymalna szerokość */
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+#uslugi .card h4 {
+    margin-bottom: 10px;
+    color: #2563eb;
+}
+
+/* Cennik */
+#cennik {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#cennik .wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#cennik .box {
+    background: #FFFFE0;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+#cennik .price {
+    font-size: 28px;
+    font-weight: bold;
+    color: #16a34a;
+    margin: 15px 0;
+}
+
+#cennik ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+
+/* Kontakt */
+#kontakt {
+    background: #dcfce7;
+}
+
+#kontakt form {
+    max-width: 400px;
+    margin: auto;
+    display: grid;
+    gap: 12px;
+}
+
+#kontakt input,
+#kontakt textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#kontakt button {
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#kontakt button:hover {
+    background: #1e3a8a;
+}
+
+/* Stopka */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+.btn-offer {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 24px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+}
+
+.btn-offer:hover {
+    background: #1e3a8a;
+}
+.offer-text {
+    border: 2px solid #2563eb; /* niebieska ramka */
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+#portfolio {
+    background: #f1f5f9;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#portfolio h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.slider {
+    overflow: hidden;
+    max-width: 700px;   /* było 900px → dopasowane do zdjęć */
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    position: relative;
+}
+
+
+.slides {
+    display: flex;
+    transition: transform 1s ease-in-out; /* płynne przesuwanie */
+}
+
+.slides img {
+    width: 100%;
+    max-width: 700px;   /* było 900px → teraz węższe */
+    height: 300px;      /* było 400px → teraz niższe */
+    object-fit: contain;
+    background: #000;
+    flex-shrink: 0;
+    margin: 0 auto;
+}
+
+
+
+/* animacja przesuwania (dla 12 zdjęć) */
+@keyframes slide {
+    0% { transform: translateX(0); }
+    6.6% { transform: translateX(0); }
+
+    8.3% { transform: translateX(-100%); }
+    15%  { transform: translateX(-100%); }
+
+    16.6% { transform: translateX(-200%); }
+    23%   { transform: translateX(-200%); }
+
+    25% { transform: translateX(-300%); }
+    31% { transform: translateX(-300%); }
+
+    33.3% { transform: translateX(-400%); }
+    39%   { transform: translateX(-400%); }
+
+    41.6% { transform: translateX(-500%); }
+    47%   { transform: translateX(-500%); }
+
+    50% { transform: translateX(-600%); }
+    55% { transform: translateX(-600%); }
+
+    58.3% { transform: translateX(-700%); }
+    63%   { transform: translateX(-700%); }
+
+    66.6% { transform: translateX(-800%); }
+    71%   { transform: translateX(-800%); }
+
+    75% { transform: translateX(-900%); }
+    79% { transform: translateX(-900%); }
+
+    83.3% { transform: translateX(-1000%); }
+    87%   { transform: translateX(-1000%); }
+
+    91.6% { transform: translateX(-1100%); }
+    95%   { transform: translateX(-1100%); }
+
+    100% { transform: translateX(0); }
+}
